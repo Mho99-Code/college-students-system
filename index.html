@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="College student registration portal">
+  <title>College Student Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="College home">
+      <span class="brand-mark">C</span>
+      <span>COLLEGE<span class="brand-light"> PORTAL</span></span>
+    </a>
+    <span class="top-label">STUDENT REGISTRATION</span>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div class="eyebrow"><span class="dot"></span> OFFICIAL STUDENT DATA COLLECTION</div>
+      <h1>Student <span>Registration</span></h1>
+      <p>Complete the form below to register your information in the college student database.</p>
+    </section>
+
+    <section class="form-card">
+      <div class="card-heading">
+        <div>
+          <h2>Student Information</h2>
+          <p>Fields marked with <b>*</b> are required.</p>
+        </div>
+        <div class="secure-mark" title="Secure submission"></div>
+      </div>
+
+      <form id="registrationForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name <b>*</b></label>
+          <input id="fullName" name="fullName" type="text" maxlength="150"
+                 placeholder="Enter your full name" autocomplete="name" required>
+          <small>Enter your full name as registered with the college.</small>
+        </div>
+
+        <div class="field">
+          <label for="studentIndex">Student Index <b>*</b></label>
+          <input id="studentIndex" name="studentIndex" type="text" maxlength="50"
+                 placeholder="Enter your student index" autocomplete="off" required>
+          <small>Make sure your index number is correct. Each index can be registered once.</small>
+        </div>
+
+        <div class="field">
+          <label for="program">Program / Department <b>*</b></label>
+          <select id="program" name="program" required>
+            <option value="">Select your program</option>
+            <option>B.Sc. Information Technology</option>
+            <option>B.Sc. Knowledge Management</option>
+            <option>B.Sc. Knowledge Engineering</option>
+            <option>Diploma of Information Technology</option>
+            <option>Diploma of Information Technology with Business</option>
+            <option>Diploma of Website Design</option>
+            <option>Diploma of E-Commerce</option>
+          </select>
+        </div>
+
+        <div id="formMessage" class="message" role="status" aria-live="polite"></div>
+
+        <button id="submitButton" type="submit">
+          <span class="button-text">Submit Registration</span>
+          <span class="button-arrow">→</span>
+        </button>
+      </form>
+      <div class="privacy-note"></div>
+    </section>
+
+    <footer>©<span id="year"></span>Mohammed Hisham </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
